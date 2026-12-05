@@ -25,8 +25,8 @@
   },
   "dependencies": {
     "node-pty": "0.6.2",
-    "ws": "2.2.0",
-    "xterm": "2.4.0"
+    "ws": "5.2.8",
+    "xterm": "5.3.0"
   },
   "devDependencies": {
     "eslint": "3.17.1"
